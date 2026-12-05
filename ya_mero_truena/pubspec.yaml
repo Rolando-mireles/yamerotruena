@@ -1,0 +1,55 @@
+name: ya_mero_truena
+description: "YaMeroTruena: análisis del sonido de ventiladores para detectar fallas."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  fl_chart: ^0.69.0
+
+  cupertino_icons: ^1.0.8
+  record: ^6.2.1
+  path_provider: ^2.1.5
+  http: ^1.6.0
+  google_sign_in: ^7.2.0
+  google_sign_in_web: ^1.1.3
+  flutter_local_notifications: ^20.1.0
+  timezone: ^0.10.1
+  web: ^1.1.1
+  share_plus: ^12.0.2
+  url_launcher: ^6.3.2
+  geolocator: ^14.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/logo/logo_app.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/logo/logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/logo/logo_adaptativo.png"
+  web:
+    generate: true
+    image_path: "assets/logo/logo.png"
+    background_color: "#FFFFFF"
+    theme_color: "#003B78"

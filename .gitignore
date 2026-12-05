@@ -1,0 +1,12 @@
+.claude/
+README_CONTEXTO.md
+README_SEGUNDA_APP_UPV.md
+*.apk
+*.aab
+*.zip
+*.tgz
+.env
+api_local/node_modules/
+api_local/uploads/
+api_local/web/
+ya_mero_truena/android/build/
